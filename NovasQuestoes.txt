@@ -1,0 +1,89 @@
+#html:true
+Principais características que fazem os BDs se sobressaírem em relação às abordagens de processamento de arquivos (Navathe)|<ul><li>Natureza Autodescritiva - armazenamento de metadados</li><li>Isolamento entre programas e dados - abstração de dados</li><li>Suporte a multiplas visões de dados - cada visão atende necessidades específicas de grupos específicos</li><li>Compartilhamento de dados e processamento de transação multiusuário - vários usuários acessam e manipulam os mesmos dados simultaneamente</li></ul>
+
+#html:true
+Definição de Banco de Dados|Conjunto organizado de informações relacionadas
+
+#html:true
+Propriedades implícitas dos BDs (Navathe)|<ul><li>Minimundo - o BD representa algum aspecto do mundo real</li><li>Logicamente coerente - os dados pertencem a um contexto</li><li>Finalidade específicas</li></ul>
+
+#html:true
+BD x SGBD|<ul><li>Conjunto organizado de informações relacionadas</li><li>Software que permite a definição, criação, manipulação e gerenciamento de um BD</li></ul>
+
+#html:true
+O que fica armazenado no dicionário de dados?|Metadados (nomes das tabelas e dos atributos, tipos dos atributos, chaves, restrições...)
+
+#html:true
+Propriedades desejáveis em BDs|<ul><li>Confiabilidade</li><li>Disponibilidade</li><li>Integridade</li><li>Segurança</li><li>Desempenho</li><li>Escalabilidade</li><li>Flexibilidade</li></ul>
+
+#html:true
+Defina a proriedade da Confiabilidade|<ul><li>Dados armazenados devem ser</li><li>Precisos</li><li>Consistentes</li><li>Protegidos contra falhas de hardware</li><li>Protegidos contra falhas de software</li><li>Protegidos contra acesso não autorizado</li></ul>
+
+#html:true
+Defina a propriedade da Disponibilidade|O BD deve estar sempre funcionando e acessível para usuários autorizados
+
+#html:true
+Defina a propriedade da Integridade|<ul><li>Dados devem estar protegidos contra alterações não autorizadas ou indevidas</li><li>Restrições de Integridade devem ser aplicadas</li></ul>
+
+#html:true
+Defina a propriedade da Segurança|<ul><li>Acesso ao BD deve ser controlado e limitado a usuários autorizados</li><li>Dados devem ser protegidos contra ameaças internas e externas</li></ul>
+
+#html:true
+Defina a propriedade do Desempenho|<ul><li>O BD deve ser capaz de processar grandes volumes de dados rapidamente</li><li>Otimizações de desempenho devem ser feitas</li></ul>
+
+#html:true
+Defina a propriedade da Escalabilidade|<ul><li>O BD deve seer capaz de lidar com um aumento na quantidade de dados armazenados ou no número de usuários</li></ul>
+
+#html:true
+Defina a propriedade da Flexibilidade|<ul><li>o BD deve perimitir que os dados sejam modelados de acordo com as necessidades do negócio em constante evolução</li></ul>
+
+#html:true
+Quais são os níveis de abstração dos BDs?|<ul><li>Modelo Físico</li><li>Modelo Lógico</li><li>Modelo Conceitual</li></ul>
+
+#html:true
+Características do Modelo Conceitual|<ul><li>Visão mais abstrata</li><li>Foca nos dados e seus relacionamentos</li><li>Independe de SGBD</li><li>Usa diagramas (como o ER)</li></ul>
+
+#html:true
+Características do Modelo Lógico|<ul><li>Traduz o modelo conceitual para estruturas relacionais (tabelas e colunas)</li><li>Foca nas estruturas e regras de negócio</li><li>Independe de SGBD</li><li>Define tipos de dados, chaves e restrições</li></ul>
+
+#html:true
+Características do Modelo Físico|<ul><li>Especifica como os dados são armazenados fisicamente no SGBD escolhido</li><li>Depende do SGBD</li><li>Define detalhes (tipos específicos, índices, partições, tabelas, triggers...)</li></ul>
+
+#html:true
+Instância de BD|<ul><li>Execução ativa de um SGBD</li><li>Conjunto de processos em execução</li><li>Conjunto de estruturas de memória que operam sobre os dados</li></ul>
+
+#html:true
+Principais Funções do SGBD|<ul><li>Definição do Esquema</li><li>Controle de redundância, acesso, e concorrência</li><li>Integridade, backup e recuperação dos Dados</li><li>Gerenciamento de transações</li><li>Fornecimento de linguagem para consulta</li></ul>
+
+#html:true
+Quais são as propriedades ACID?|<ul><li>Atomicidade</li><li>Consistência</li><li>Isolamento</li><li>Durabilidade</li></ul>
+
+#html:true
+Defina a Propriedade da Atomicidade|Cada transação é uma unidade **indivisível** de trabalho
+
+#html:true
+Defina a Propriedade da Consistência|Toda transações levarão o BD de um estado consistente para outro estado consistente, respeitando todas as regras
+
+#html:true
+Defina a Propriedade do Isolamento|Nenhuma transação interfere em outra, mesmo que ocorram simultaneamente
+
+#html:true
+Defina a Propriedade da Durabilidade|Uma vez confirmada a transação, o BD **jamais** retornará para um estado em que essa transação não existia
+
+#html:true
+Características dos SGBDs Hierárquicos|<ul><li>Informações só podiam ser obtidas a partir de um nó raiz</li><li>Rígido</li><li>Pouco escalável</li></ul>
+
+#html:true
+Características dos SGBDs em Rede|<ul><li>Um registro podia tervários pais e filhos</li><li>Difícil compreensão</li><li>Pouco flexível</li></ul>
+
+#html:true
+Características dos SGBDs Relacionais|<ul><li>Permite que os dados sejam organizados em tabelas</li><li>Simples</li><li>Flexível</li></ul>
+
+#html:true
+Características dos SGBDs Orientados a Objetos|Podem armazenar objetos complexos nativamente
+
+#html:true
+Características dos SGBDs Objeto-Relacionais|Combinam SGBDs Relacionais e SGBDs Orientados a Objetos
+
+#html:true
+Características dos SGBDs NoSQL|<ul><li>Lida com grandes volumes de dados não estruturados (ou semiestruturados)</li><li>Arquitetura distribuída</li><li>Flexibilidade na modelagem dos dados</li></ul>
